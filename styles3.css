@@ -1,0 +1,26 @@
+body {
+    font-size: 24px;
+}
+.green {
+    color: rgb(21, 129, 21);
+}
+.red {
+    color: rgb(248, 12, 12);
+}
+
+li.red {
+    color: red;
+}
+li.blue {
+    color: blue;
+}
+li.green {
+    color: green;
+}
+
+.italic {
+    font-style: italic;
+}
+.bold {
+    font-weight: bold;
+}
